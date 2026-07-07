@@ -1,0 +1,488 @@
+[
+    {
+      "title": "Mastering JavaScript: A Deep Dive into Async/Await",
+      "description": "JavaScript's async/await syntax has transformed how developers handle asynchronous code. Learn how to use it effectively to write cleaner, more readable code.",
+      "content": {
+        "time": 1732730513829,
+        "blocks": [
+          {
+            "id": "CBTAF9NWal",
+            "type": "paragraph",
+            "data": {
+              "text": "Asynchronous programming is at the heart of modern JavaScript development. With the introduction of async/await, writing non-blocking code has become more intuitive than ever. This article explores how to master async/await and avoid common pitfalls."
+            }
+          },
+          {
+            "id": "k819RHefmb",
+            "type": "header",
+            "data": {
+              "text": "What is Async/Await?",
+              "level": 3
+            }
+          },
+          {
+            "id": "jwvw7flKJz",
+            "type": "paragraph",
+            "data": {
+              "text": "Async/await is syntactic sugar built on top of Promises. The 'async' keyword turns a function into one that returns a Promise, while 'await' pauses the execution inside that function until a Promise resolves. This makes asynchronous code look and behave like synchronous code, greatly improving readability."
+            }
+          },
+          {
+            "id": "VetGifowsX",
+            "type": "paragraph",
+            "data": {
+              "text": "Before async/await, developers relied on callbacks and then Promise chains, which often led to deeply nested code — commonly known as 'callback hell'. Async/await flattens this structure dramatically."
+            }
+          },
+          {
+            "id": "HJ-4Ap6eo3",
+            "type": "header",
+            "data": {
+              "text": "Key Benefits of Async/Await",
+              "level": 3
+            }
+          },
+          {
+            "id": "dZy445yHla",
+            "type": "paragraph",
+            "data": {
+              "text": "Here are the major advantages that async/await brings to the table:"
+            }
+          },
+          {
+            "id": "lJOfdJhYb8",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "Readability: Code reads like synchronous code, making it easier to follow the flow of execution.",
+                "Error Handling: You can use familiar try/catch blocks instead of .catch() chains.",
+                "Debugging: Stack traces are cleaner and easier to understand compared to Promise chains."
+              ]
+            }
+          },
+          {
+            "id": "I4zWg0MX4S",
+            "type": "paragraph",
+            "data": {
+              "text": "These benefits make async/await the preferred approach for handling asynchronous operations in modern JavaScript applications."
+            }
+          },
+          {
+            "id": "yqHlkfTP2_",
+            "type": "header",
+            "data": {
+              "text": "Common Pitfalls to Avoid",
+              "level": 3
+            }
+          },
+          {
+            "id": "-yssL1qQl4",
+            "type": "paragraph",
+            "data": {
+              "text": "One common mistake is using await inside a regular loop like forEach, which doesn't handle async functions properly. Use a for...of loop instead. Also, always wrap your await calls in try/catch blocks to gracefully handle rejected Promises and prevent unhandled exceptions."
+            }
+          },
+          {
+            "id": "nIhIzI0pSH",
+            "type": "paragraph",
+            "data": {
+              "text": "Another pitfall is making sequential await calls when the operations are independent. Use Promise.all() to run multiple async operations in parallel, significantly improving performance."
+            }
+          },
+          {
+            "id": "M10JbPXuVm",
+            "type": "header",
+            "data": {
+              "text": "Real World Example",
+              "level": 3
+            }
+          },
+          {
+            "id": "VAjXKCRjvd",
+            "type": "paragraph",
+            "data": {
+              "text": "Consider fetching user data and their posts from an API. With async/await, you can write 'const user = await getUser(id)' followed by 'const posts = await getPosts(user.id)' in a clean, linear fashion. For independent requests, use 'const [user, settings] = await Promise.all([getUser(id), getSettings(id)])' to parallelize them."
+            }
+          },
+          {
+            "id": "fKnPJVNzaz",
+            "type": "header",
+            "data": {
+              "text": "Conclusion",
+              "level": 3
+            }
+          },
+          {
+            "id": "jf-l0Fr4pn",
+            "type": "paragraph",
+            "data": {
+              "text": "Async/await is one of the most powerful features in modern JavaScript. By understanding its mechanics and avoiding common pitfalls, you can write asynchronous code that is clean, efficient, and easy to maintain. Mastering it is essential for any serious JavaScript developer."
+            }
+          },
+          {
+            "id": "fVhC2OX33J",
+            "type": "paragraph",
+            "data": {
+              "text": "Have you switched from Promises to async/await in your projects? Share your experience in the comments below!"
+            }
+          }
+        ],
+        "version": "2.30.2"
+      },
+      "coverImg": "https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=800&q=80",
+      "category": "JavaScript",
+      "author": {
+        "_id": "66967eb614fcfccc4ec8abc0",
+        "email": "user2@gmail.com"
+      },
+      "rating": 5,
+      "createdAt": "2024-11-27T18:01:53.787Z",
+      "__v": 0
+    },
+    {
+      "title": "Getting Started with React: A Beginner's Complete Guide",
+      "description": "React has become the most popular frontend library in the world. This guide walks you through everything you need to know to get started building UIs with React.",
+      "content": {
+        "time": 1722373847871,
+        "blocks": [
+          {
+            "id": "dUA47-obKI",
+            "type": "header",
+            "data": {
+              "text": "Why React?",
+              "level": 2
+            }
+          },
+          {
+            "id": "vCNuf08P90",
+            "type": "paragraph",
+            "data": {
+              "text": "React, developed by Meta, revolutionized how developers build user interfaces. Its component-based architecture encourages reusability, and its virtual DOM makes UI updates blazingly fast. Whether you're building a simple landing page or a complex web application, React scales beautifully."
+            }
+          },
+          {
+            "id": "c3r3j7fW7H",
+            "type": "header",
+            "data": {
+              "text": "Core Concepts You Must Learn",
+              "level": 2
+            }
+          },
+          {
+            "id": "3pTHg8IzMg",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "Components: The building blocks of every React app. Think of them as custom HTML elements with their own logic.",
+                "Props: The way data is passed from parent to child components, making components dynamic and reusable.",
+                "State & Hooks: useState and useEffect are the most fundamental hooks, managing dynamic data and side effects in functional components."
+              ]
+            }
+          }
+        ],
+        "version": "2.30.2"
+      },
+      "coverImg": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&q=80",
+      "category": "React",
+      "author": null,
+      "rating": 4,
+      "createdAt": "2024-07-30T21:09:59.876Z",
+      "__v": 0
+    },
+    {
+      "title": "Understanding RESTful APIs: Design Principles and Best Practices",
+      "description": "REST APIs are the backbone of modern web applications. Learn how to design clean, scalable, and developer-friendly APIs following industry best practices.",
+      "content": {
+        "time": 1721189792364,
+        "blocks": [
+          {
+            "id": "43H6bQ1Xnh",
+            "type": "paragraph",
+            "data": {
+              "text": "A RESTful API (Representational State Transfer) is a set of rules and conventions for building web services. It uses standard HTTP methods like GET, POST, PUT, PATCH, and DELETE to perform CRUD operations on resources. A well-designed REST API is intuitive, consistent, and easy to consume."
+            }
+          },
+          {
+            "id": "bYMPG022es",
+            "type": "header",
+            "data": {
+              "text": "Key REST Principles",
+              "level": 3
+            }
+          },
+          {
+            "id": "s2Z5wZzyeY",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "Statelessness: Every request must contain all the information needed. The server doesn't store client session state.",
+                "Uniform Interface: Use consistent URL structures (e.g., /users, /users/:id) and standard HTTP methods.",
+                "Resource-Based: Everything is a resource identified by a URL. Use nouns, not verbs (e.g., /posts not /getPosts)."
+              ]
+            }
+          }
+        ],
+        "version": "2.30.2"
+      },
+      "coverImg": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80",
+      "category": "Backend",
+      "author": null,
+      "rating": 5,
+      "createdAt": "2024-07-17T04:16:32.839Z",
+      "__v": 0
+    },
+    {
+      "title": "CSS Grid vs Flexbox: When to Use Which?",
+      "description": "CSS Grid and Flexbox are both powerful layout systems, but they solve different problems. This guide helps you understand when to use each one for perfect layouts.",
+      "content": {
+        "time": 1721189622755,
+        "blocks": [
+          {
+            "id": "ac3MPa-wId",
+            "type": "paragraph",
+            "data": {
+              "text": "Choosing between CSS Grid and Flexbox is a common dilemma for frontend developers. Both are modern, powerful, and well-supported in all major browsers — but they shine in different scenarios. Understanding their core differences will make you a much more effective CSS developer."
+            }
+          },
+          {
+            "id": "ac3MPa-wId2",
+            "type": "header",
+            "data": {
+              "text": "Flexbox: One-Dimensional Layouts",
+              "level": 3
+            }
+          },
+          {
+            "id": "ac3MPa-wId3",
+            "type": "paragraph",
+            "data": {
+              "text": "Flexbox is designed for one-dimensional layouts — either a row or a column. It excels at distributing space along a single axis and aligning items. Use Flexbox for navbars, button groups, centering elements, or any component where items flow in a single direction."
+            }
+          },
+          {
+            "id": "ac3MPa-wId4",
+            "type": "header",
+            "data": {
+              "text": "CSS Grid: Two-Dimensional Layouts",
+              "level": 3
+            }
+          },
+          {
+            "id": "ac3MPa-wId5",
+            "type": "paragraph",
+            "data": {
+              "text": "CSS Grid is built for two-dimensional layouts — rows AND columns simultaneously. It's perfect for complex page layouts, card grids, dashboards, and anything where you need to control placement in both directions. Grid gives you precise control that Flexbox simply cannot provide."
+            }
+          }
+        ],
+        "version": "2.30.2"
+      },
+      "coverImg": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80",
+      "category": "CSS",
+      "author": null,
+      "rating": 5,
+      "createdAt": "2024-07-17T04:13:43.636Z",
+      "__v": 0
+    },
+    {
+      "title": "Introduction to Node.js: Building Scalable Backend Applications",
+      "description": "Node.js has changed the way we think about server-side development. Discover how its non-blocking, event-driven architecture makes it ideal for building fast and scalable applications.",
+      "content": {
+        "time": 1721189525884,
+        "blocks": [
+          {
+            "id": "jojvRuTfXA",
+            "type": "paragraph",
+            "data": {
+              "text": "Node.js is a runtime environment that lets you run JavaScript on the server side. Built on Chrome's V8 engine, it uses a non-blocking, event-driven I/O model that makes it lightweight and efficient — perfect for data-intensive real-time applications."
+            }
+          },
+          {
+            "id": "jojvRuTfXA2",
+            "type": "header",
+            "data": {
+              "text": "Why Developers Love Node.js",
+              "level": 3
+            }
+          },
+          {
+            "id": "jojvRuTfXA3",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "JavaScript everywhere: Use the same language on frontend and backend, reducing context switching.",
+                "Massive ecosystem: npm has over 2 million packages, covering almost every use case imaginable.",
+                "High performance: Its event loop handles thousands of concurrent connections without thread overhead.",
+                "Great for APIs: Node.js with Express is one of the fastest ways to build a REST API."
+              ]
+            }
+          }
+        ],
+        "version": "2.30.2"
+      },
+      "coverImg": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=800&q=80",
+      "category": "Backend",
+      "author": null,
+      "rating": 5,
+      "createdAt": "2024-07-17T04:12:06.613Z",
+      "__v": 0
+    },
+    {
+      "title": "Git & GitHub: The Complete Workflow for Developers",
+      "description": "Version control is a non-negotiable skill for every developer. This guide covers everything from basic Git commands to collaborative GitHub workflows used in professional teams.",
+      "content": {
+        "time": 1721189466352,
+        "blocks": [
+          {
+            "id": "7p3itJ-dAH",
+            "type": "paragraph",
+            "data": {
+              "text": "Git is the world's most widely used distributed version control system. It tracks changes in your codebase, enables collaboration, and lets you revert to any previous state. Paired with GitHub, it becomes the standard platform for open-source collaboration and professional software development."
+            }
+          },
+          {
+            "id": "7p3itJ-dAH2",
+            "type": "header",
+            "data": {
+              "text": "Essential Git Commands",
+              "level": 3
+            }
+          },
+          {
+            "id": "7p3itJ-dAH3",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "git init / git clone: Start a new repo or clone an existing one.",
+                "git add & git commit: Stage changes and save a snapshot with a meaningful message.",
+                "git push & git pull: Sync your local changes with the remote repository.",
+                "git branch & git merge: Create isolated branches for features and merge them back when ready."
+              ]
+            }
+          }
+        ],
+        "version": "2.30.2"
+      },
+      "coverImg": "https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=800&q=80",
+      "category": "DevOps",
+      "author": null,
+      "rating": 4,
+      "createdAt": "2024-07-17T04:11:06.840Z",
+      "__v": 0
+    },
+    {
+      "title": "MongoDB for Beginners: Getting Started with NoSQL Databases",
+      "description": "MongoDB is the world's most popular NoSQL database. Learn its core concepts, how to model data with documents, and how to perform CRUD operations using Mongoose in a Node.js app.",
+      "content": {
+        "time": 1721189712628,
+        "blocks": [
+          {
+            "id": "35KldVPqbl",
+            "type": "paragraph",
+            "data": {
+              "text": "MongoDB is a document-oriented NoSQL database that stores data in flexible, JSON-like BSON documents. Unlike relational databases, MongoDB doesn't require a predefined schema, making it incredibly flexible and well-suited for applications with evolving data structures."
+            }
+          },
+          {
+            "id": "oVlowts6pT",
+            "type": "paragraph",
+            "data": {
+              "text": "In a Node.js application, Mongoose is the go-to ODM (Object Data Modeling) library for MongoDB. It provides schema-based data modeling, built-in validation, query building, and middleware support — making it much easier to work with MongoDB in a structured way."
+            }
+          },
+          {
+            "id": "oVlowts6pT2",
+            "type": "header",
+            "data": {
+              "text": "Key Concepts in MongoDB",
+              "level": 3
+            }
+          },
+          {
+            "id": "oVlowts6pT3",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "Collections: Equivalent to tables in SQL. A collection holds multiple documents.",
+                "Documents: JSON-like objects that hold your data. Each document has a unique _id field.",
+                "Indexes: Improve query performance by creating indexes on frequently queried fields.",
+                "Aggregation Pipeline: A powerful framework for data transformation and analysis."
+              ]
+            }
+          }
+        ],
+        "version": "2.30.2"
+      },
+      "coverImg": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&q=80",
+      "category": "Database",
+      "author": null,
+      "rating": 4,
+      "createdAt": "2024-07-17T04:07:11.141Z",
+      "__v": 0
+    },
+    {
+      "title": "Docker Explained: Containerize Your Applications Like a Pro",
+      "description": "Docker has become an essential tool in modern software development. Learn how containers work, how to write Dockerfiles, and how to use Docker Compose for multi-service applications.",
+      "content": {
+        "time": 1721189049860,
+        "blocks": [
+          {
+            "id": "LdFAdzzfLe",
+            "type": "paragraph",
+            "data": {
+              "text": "Docker is a platform that lets you package your application and all its dependencies into a standardized unit called a container. Containers are lightweight, portable, and consistent — they run the same way regardless of the environment. This eliminates the classic 'it works on my machine' problem."
+            }
+          },
+          {
+            "id": "LdFAdzzfLe2",
+            "type": "header",
+            "data": {
+              "text": "Containers vs Virtual Machines",
+              "level": 3
+            }
+          },
+          {
+            "id": "LdFAdzzfLe3",
+            "type": "paragraph",
+            "data": {
+              "text": "Unlike Virtual Machines that virtualize the entire OS, Docker containers share the host OS kernel and only isolate the application process. This makes containers much faster to start, far more lightweight (MBs vs GBs), and more efficient with system resources."
+            }
+          },
+          {
+            "id": "LdFAdzzfLe4",
+            "type": "header",
+            "data": {
+              "text": "Key Docker Concepts",
+              "level": 3
+            }
+          },
+          {
+            "id": "LdFAdzzfLe5",
+            "type": "list",
+            "data": {
+              "style": "unordered",
+              "items": [
+                "Dockerfile: A script of instructions to build a Docker image for your application.",
+                "Image: A read-only snapshot of your app and its environment, built from a Dockerfile.",
+                "Container: A running instance of an image. You can run multiple containers from the same image.",
+                "Docker Compose: A tool for defining and running multi-container apps (e.g., app + database + cache) with a single YAML file."
+              ]
+            }
+          }
+        ],
+        "version": "2.30.2"
+      },
+      "coverImg": "https://images.unsplash.com/photo-1605745341112-85968b19335b?w=800&q=80",
+      "category": "DevOps",
+      "author": null,
+      "rating": 4,
+      "createdAt": "2024-07-17T04:04:10.341Z",
+      "__v": 0
+    }
+  ]
